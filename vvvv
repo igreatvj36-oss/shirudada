@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>최종 이미지 갤러리</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            /* 아주 연한 회색 배경 */
+            background-color: #f2f2f2; 
+            font-family: 'Malgun Gothic', sans-serif;
+            text-align: center;
+        }
+
+        /* 상단 영역 (표지, 연달력) */
+        .top-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .featured-item {
+            /* 상단 이미지 크기 적절히 조정 */
+            width: 380px; 
+        }
+
+        .featured-item img {
+            width: 100%;
+            height: auto;
+            /* 배경보다 진한 회색 테두리 3px */
+            border: 3px solid #bcbcbc; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            box-sizing: border-box; /* 테두리가 이미지 크기에 포함되도록 */
+        }
+
+        /* 본문 영역 제목 */
+        .section-title {
+            font-size: 1.2em;
+            color: #444;
+            font-weight: bold;
+            margin: 40px 0 25px;
+            text-align: left;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            border-left: 5px solid #bcbcbc;
+            padding-left: 15px;
+        }
+
+        /* 본문 그리드 (6열) */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr); 
+            gap: 15px; 
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .image-grid img {
+            width: 100%;
+            height: auto;
+            background-color: #fff;
+            /* 배경보다 진한 회색 테두리 3px */
+            border: 3px solid #bcbcbc; 
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15); 
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+
+        /* 마우스를 올렸을 때 효과 */
+        .image-grid img:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+            /* 호버 시 테두리 색상을 살짝 더 진하게 변경 가능 */
+            border-color: #888; 
+        }
+
+        .caption {
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #333;
+        }
+
+        /* 모바일 대응 */
+        @media (max-width: 900px) {
+            .image-grid { grid-template-columns: repeat(3, 1fr); }
+            .featured-item { width: 45%; }
+        }
+        @media (max-width: 480px) {
+            .image-grid { grid-template-columns: repeat(2, 1fr); }
+            .top-container { flex-direction: column; align-items: center; }
+            .featured-item { width: 90%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-container">
+        <div class="featured-item">
+            <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1001_preview.jpg?t=38799465">
+            <div class="caption">&lt;표지&gt;</div>
+        </div>
+        <div class="featured-item">
+            <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1026_preview.jpg?t=790905178">
+            <div class="caption">&lt;연달력&gt;</div>
+        </div>
+    </div>
+
+    <div class="section-title">월별 상세 이미지</div>
+
+    <div class="image-grid">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1002_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1003_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1004_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1005_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1006_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1007_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1008_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1009_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1010_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1011_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1012_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1013_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1014_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1015_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1016_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1017_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1018_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1019_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1020_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1021_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1022_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1023_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1024_preview.jpg?t=790905178">
+        <img src="https://xpod3.publog.co.kr/PublogStorage/2025/12/14/20251214_37820681/document/new/1025_preview.jpg?t=790905178">
+    </div>
+
+</body>
+</html>
